@@ -1,1 +1,1 @@
-# CMU-Labs
+# shark-pygame
