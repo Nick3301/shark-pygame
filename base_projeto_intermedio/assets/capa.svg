@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="title">
+  <title id="title">Imagem de apresentação</title>
+  <rect width="800" height="320" fill="#d9e6d9"/>
+  <circle cx="672" cy="75" r="45" fill="#efd18d"/>
+  <path d="M0 250L140 115L280 250Z" fill="#8ebaa0"/>
+  <path d="M180 260L390 72L590 260Z" fill="#5a9077"/>
+  <path d="M490 260L640 130L800 260Z" fill="#a4c6a9"/>
+  <rect x="0" y="260" width="800" height="60" fill="#3a7459"/>
+  <text x="45" y="64" fill="#1f4a38" font-family="Arial,sans-serif" font-size="29" font-weight="bold">A minha imagem de destaque</text>
+</svg>
